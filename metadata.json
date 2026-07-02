@@ -1,0 +1,6 @@
+{
+  "name": "D&D Generator & Story Tracker",
+  "description": "An interactive, multi-device real-time sync tool for DMs to generate adventures, monsters, NPCs, maps, and track campaign narratives with AI-driven DM assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
